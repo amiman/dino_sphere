@@ -1,0 +1,18 @@
+--extra-index-url https://download.pytorch.org/whl/cu129
+torch
+torchvision
+timm, torchvision
+lpips
+scikit-image
+scikit-learn
+seaborn
+matplotlib
+skops
+numpy<2.0.0
+pillow
+geomstats
+tensorboard
+pytorch-lightning
+flow_matching
+torch-fidelity
+termcolor
